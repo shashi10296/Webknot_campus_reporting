@@ -1,0 +1,15 @@
+# AI Conversation Log - Campus Event Management Project
+
+**User**: I need to design a campus event management system with reporting capabilities. What should I consider for the database schema?
+
+**Claude**: For a multi-tenant campus event system, you'll need tables for colleges, events, students, registrations, attendance, and feedback. Consider making event IDs unique per college rather than globally. Include college_id in relevant tables to separate data.
+
+**User**: What API endpoints should I implement for the reporting functionality?
+
+**Claude**: You'll need endpoints for: creating events, registering students, marking attendance, collecting feedback, and generating reports. For reports, implement: event popularity (registrations count), attendance percentage, and average feedback scores.
+
+**User**: What edge cases should I consider?
+
+**Claude**: Handle duplicate registrations, prevent duplicate attendance marking, manage missing feedback, and consider how to handle cancelled events. Add unique constraints on appropriate table combinations.
+
+**My decisions**: I followed Claude's suggestions on schema design but added my own implementation details for the APIs. I decided to use SQLite for the prototype and Node.js/Express for the backend.
